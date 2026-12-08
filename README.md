@@ -6,7 +6,7 @@
 ### 👩‍💻 About Me
 - 🔭 Currently learning and exploring the world of code  
 - 💡 Interested in solving problems with logic and creativity  
-- 🌱 Learning: **Python**, **C**, **C++**, and more to come!  
+- 🌱 Learning: **Python**, **C**, **C++**, **R** and more to come!  
 - 🚀 Dreaming of building meaningful tech projects  
 
 ---
