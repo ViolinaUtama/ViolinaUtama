@@ -6,14 +6,14 @@
 ### 👩‍💻 About Me
 - 🔭 Currently learning and exploring the world of code  
 - 💡 Interested in solving problems with logic and creativity  
-- 🌱 Learning: **Phyton**, **C**, **C++**, and more to come!  
+- 🌱 Learning: **Python**, **C**, **C++**, and more to come!  
 - 🚀 Dreaming of building meaningful tech projects  
 
 ---
 
 ### 🛠️ Tech Stack
 <p>
-  <img src="https://img.shields.io/badge/Phyton-orange?style=for-the-badge&logo=Phyton&logoColor=FFFFF0" />
+  <img src="https://img.shields.io/badge/Python-orange?style=for-the-badge&logo=Python&logoColor=FFFFF0" />
   <img src="https://img.shields.io/badge/C-green?style=for-the-badge&logo=c&logoColor=FFFFF0" />
   <img src="https://img.shields.io/badge/C++-blue?style=for-the-badge&logo=cplusplus&logoColor=FFFFF0" />
   <img src="https://img.shields.io/badge/Learning%20More-FFA500?style=for-the-badge" />
